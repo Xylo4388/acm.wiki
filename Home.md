@@ -4,14 +4,14 @@
 **Alt Checker** is a Minecraft mod that helps players identify alternate accounts (alts) by analyzing in-game behavior. It utilizes the **Polsu API** to check for linked accounts through a combination of quickbuy and hotbar setups, providing a quick and efficient way to spot potential alts.
 
 ## **Table of Contents**
-1. [Features](https://github.com/Xylo4388/acm/wiki/_new#features)
-2. [Installation](https://github.com/Xylo4388/acm/wiki/_new#installation)
-3. [Commands](https://github.com/Xylo4388/acm/wiki/_new#commands)
-4. [Usage](https://github.com/Xylo4388/acm/wiki/_new#usage)
-5. [How It Works](https://github.com/Xylo4388/acm/wiki/_new#how-it-works)
-6. [Why Use Alt Checker?](https://github.com/Xylo4388/acm/wiki/_new#why-use-alt-checker)
-7. [Roadmap](https://github.com/Xylo4388/acm/wiki/_new#%EF%B8%8F-roadmap)
-8. [Credits](https://github.com/Xylo4388/acm/wiki/_new#credits)
+1. [Features](https://github.com/Xylo4388/acm/wiki/#features)
+2. [Installation](https://github.com/Xylo4388/acm/wiki/#installation)
+3. [Commands](https://github.com/Xylo4388/acm/wiki/#commands)
+4. [Usage](https://github.com/Xylo4388/acm/wiki/#usage)
+5. [How It Works](https://github.com/Xylo4388/acm/wiki/#how-it-works)
+6. [Why Use Alt Checker?](https://github.com/Xylo4388/acm/wiki/#why-use-alt-checker)
+7. [Roadmap](https://github.com/Xylo4388/acm/wiki/#%EF%B8%8F-roadmap)
+8. [Credits](https://github.com/Xylo4388/acm/wiki/#credits)
 
 ---
 
@@ -100,7 +100,7 @@ Alt Checker is useful for:
 
 ---
 
-## [🛣️](https://emojipedia.org/motorway) **Roadmap**
+## 🛣️**Roadmap**
 
 - **Better Alt Detection:**
 Add feature to check for Skins and Name History
