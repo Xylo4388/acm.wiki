@@ -33,7 +33,7 @@
 ## **Installation**
 
 1. **Download the Alt Checker Mod** from the [official source](https://modrinth.com/mod/acm).
-2. Place the downloaded `.jar` file in your Minecraft mods folder (`.minecraft/mods`).
+2. Place the downloaded `.jar` file in your Minecraft mods folder `.minecraft/mods`.
 3. Ensure you are running Minecraft with Forge for 1.8.9.
 4. Launch Minecraft, and the mod will be ready to use!
 
