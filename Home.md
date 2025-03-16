@@ -10,7 +10,7 @@
 4. [Usage](https://github.com/Xylo4388/acm/wiki/#usage)
 5. [How It Works](https://github.com/Xylo4388/acm/wiki/#how-it-works)
 6. [Why Use Alt Checker?](https://github.com/Xylo4388/acm/wiki/#why-use-alt-checker)
-7. [Roadmap](https://github.com/Xylo4388/acm/wiki/#%EF%B8%8F-roadmap)
+7. [Roadmap](https://github.com/Xylo4388/acm/wiki/#%EF%B8%8Froadmap)
 8. [Credits](https://github.com/Xylo4388/acm/wiki/#credits)
 
 ---
